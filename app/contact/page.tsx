@@ -20,6 +20,7 @@ Comment: ${comment}`
   return (
     <div style={{ padding: "20px" }}>
       <h1>Contact Us</h1>
+      <h2>User Contact Form</h2>
 
       <form onSubmit={handleSubmit}>
         <div>
